@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0E0E0D"/>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#171615" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <circle cx="170" cy="315" r="85" fill="none" stroke="#E5E0D6" stroke-width="2"/>
+  <circle cx="170" cy="315" r="38" fill="#E5E0D6"/>
+  <rect x="285" y="230" width="10" height="10" fill="#C74E36"/>
+
+  <text x="300" y="300" font-family="Georgia, serif" font-size="72" fill="#E5E0D6">Sigrid Dahl</text>
+  <text x="304" y="360" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#C74E36" letter-spacing="8">DOCUMENTARY PHOTOGRAPHER</text>
+
+  <text x="80" y="490" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#B5B0A4">The North Atlantic, in black and white.</text>
+  <text x="80" y="535" font-family="'Courier New', monospace" font-size="14" fill="#6E6A60" letter-spacing="3">REYKJAVÍK · THE BLACK SAND, 2024–26 · NOV 2026</text>
+</svg>
